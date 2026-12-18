@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXEL RUN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <header>
+            <div class="logo">■ PIXEL RUN</div>
+            <div class="subtitle">RUN • JUMP • SURVIVE</div>
+        </header>
+        <section class="game" id="game">
+            <div class="sun"></div>
+            <div class="cloud cloud-a"></div>
+            <div class="cloud cloud-b"></div>
+            <div class="mountain mountain-a"></div>
+            <div class="mountain mountain-b"></div>
+            <div class="hud">
+                <div><small>SCORE</small><strong id="score">0000</strong></div>
+                <div class="best"><small>BEST</small><strong id="best">0000</strong></div>
+            </div>
+            <div class="track-lines"></div>
+            <div class="ground"></div>
+            <div id="runner" class="runner">
+                <div class="head"></div>
+                <div class="body"></div>
+                <div class="arm arm-one"></div>
+                <div class="arm arm-two"></div>
+                <div class="leg leg-one"></div>
+                <div class="leg leg-two"></div>
+            </div>
+            <div id="obstacles"></div>
+            <div id="coins"></div>
+            <div id="overlay" class="overlay">
+                <div class="modal">
+                    <div class="eyebrow">8-BIT ENDLESS RUNNER</div>
+                    <h1 id="title">PIXEL<br><span>RUN</span></h1>
+                    <p id="description">The world keeps moving.<br>How far can you run?</p>
+                    <div class="controls"><kbd>SPACE</kbd> or <kbd>↑</kbd> or <kbd>CLICK</kbd> to jump</div><button
+                        id="start">START RUN <span>▶</span></button>
+                </div>
+            </div>
+            <div id="toast" class="toast"></div>
+        </section>
+        <footer><span>MADE FOR THE PIXEL-LOVING</span><span>PRESS SPACE TO JUMP</span></footer>
+    </main>
+    <script src="game.js"></script>
+</body>
+
+</html>
